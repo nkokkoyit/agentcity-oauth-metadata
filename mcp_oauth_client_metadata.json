@@ -1,0 +1,18 @@
+{
+  "client_id": "https://nkokkoyit.github.io/agentcity-oauth-metadata/mcp_oauth_client_metadata.json",
+  "client_name": "AgentCity Studio (Agentic-video)",
+  "client_uri": "https://github.com/nkokkoyit/Agentic-video",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback",
+    "http://localhost:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech speech_history_read voice_generation flows pronunciation_dictionaries_read user_read"
+}
